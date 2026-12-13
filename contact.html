@@ -2,30 +2,61 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <title>تواصل معنا - كافيه وقهوة مختصة</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بن رضا علوان - تواصل معنا</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <h1>تواصل معنا</h1>
-    <nav>
+    <h1>بن رضا علوان</h1>
+    <nav aria-label="التنقل الرئيسي">
       <a href="index.html">الرئيسية</a>
-      <a href="about.html">من نحن</a>
+      <a href="about.html">عن المحل</a>
       <a href="contact.html">تواصل معنا</a>
     </nav>
   </header>
 
   <main>
-    <h2>يسعدنا تواصلكم</h2>
-    <form id="contactForm">
-      <input type="text" id="name" placeholder="الاسم" required>
-      <input type="email" id="email" placeholder="البريد الإلكتروني" required>
-      <textarea id="msg" placeholder="رسالتك..." required></textarea>
-      <button type="submit">إرسال</button>
-    </form>
-    <p id="status"></p>
+    <section class="contact-info">
+      <h2>معلومات التواصل</h2>
+      <p><strong>العنوان:</strong> الحلة - بابل</p>
+      <p><strong>الهاتف:</strong> متوفر عبر صفحة المحل الرسمية في الحلة</p>
+      <p><strong>البريد الإلكتروني:</strong> info@benrida-hilla.example</p>
+    </section>
+
+    <section class="contact-form">
+      <h2>أرسل رسالتك</h2>
+      <form id="contactForm">
+        <div>
+          <label for="name">الاسم</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div>
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+          <label for="subject">الموضوع</label>
+          <input type="text" id="subject" name="subject" required>
+        </div>
+
+        <div>
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+
+        <button type="submit">إرسال</button>
+      </form>
+      <p id="formStatus"></p>
+    </section>
   </main>
 
-  <script src="script.js"></script>
+  <footer>
+    <p>بن رضا علوان - الحلة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
